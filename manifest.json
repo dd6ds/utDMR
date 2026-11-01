@@ -3,7 +3,7 @@
   "title": "UTDMR",
   "version": "0.1.0",
   "description": "BrandMeister DMR client for Ubuntu Touch",
-  "maintainer": "Dennis Schneck DD6DS <dennisschneck@web.de>",
+  "maintainer": "Dennis Schneck DD6DS <dd6ds@eclipso.de>",
   "architecture": "$ENV{CLICK_ARCH}",
   "framework": "ubuntu-sdk-20.04",
   "hooks": {
