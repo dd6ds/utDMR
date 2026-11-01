@@ -13,7 +13,7 @@ namespace {
 
 const QString kSettingsKey = QStringLiteral("language");
 const QString kTranslationDir = QStringLiteral(":/i18n");
-const QString kPrefix = QStringLiteral("ubdmr_");
+const QString kPrefix = QStringLiteral("utdmr_");
 // English is the source language and needs no translation file.
 const QString kSourceLanguage = QStringLiteral("en");
 
@@ -60,7 +60,7 @@ void LanguageManager::install()
 {
     QCoreApplication::removeTranslator(&m_translator);
     const QLocale locale = m_language.isEmpty() ? QLocale::system() : QLocale(m_language);
-    const bool loaded = m_translator.load(locale, QStringLiteral("ubdmr"), QStringLiteral("_"),
+    const bool loaded = m_translator.load(locale, QStringLiteral("utdmr"), QStringLiteral("_"),
                                           kTranslationDir);
     if (loaded)
         QCoreApplication::installTranslator(&m_translator);

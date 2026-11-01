@@ -50,7 +50,7 @@ jobs:
       - name: Upload workflow artifact
         uses: actions/upload-artifact@v7
         with:
-          name: ubdmr-${{ steps.click.outputs.version }}-arm64
+          name: utdmr-${{ steps.click.outputs.version }}-arm64
           path: dist/
           retention-days: 30
 
@@ -63,17 +63,17 @@ jobs:
             TAG="build-$(date -u +%Y%m%d-%H%M)"
           fi
           cat > notes.md <<EOF
-          ubDMR ${{ steps.click.outputs.version }} für Ubuntu Touch (arm64, 20.04 / 24.04), gebaut von Commit ${GITHUB_SHA::7}.
+          UTDMR ${{ steps.click.outputs.version }} für Ubuntu Touch (arm64, 20.04 / 24.04), gebaut von Commit ${GITHUB_SHA::7}.
 
           **Installieren** (Telefon per USB, Entwicklermodus an):
           \`\`\`bash
-          adb push ubdmr_*_arm64.click /home/phablet/Downloads/
-          adb shell pkcon install-local --allow-untrusted /home/phablet/Downloads/ubdmr_*_arm64.click
+          adb push utdmr_*_arm64.click /home/phablet/Downloads/
+          adb shell pkcon install-local --allow-untrusted /home/phablet/Downloads/utdmr_*_arm64.click
           \`\`\`
           Oder die .click-Datei auf dem Telefon mit dem OpenStore öffnen.
           EOF
           gh release create "$TAG" dist/* \
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
-            --title "ubDMR $TAG" \
+            --title "UTDMR $TAG" \
             --notes-file notes.md

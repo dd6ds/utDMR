@@ -466,8 +466,8 @@
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="181" />
-      <source>Transmitting needs a valid amateur radio licence. Ubuntu Touch pauses apps in the background; to keep listening with the screen off, exempt ubDMR from suspension (UT Tweak Tool → Apps &amp; Scopes).</source>
-      <translation>Transmitir requiere una licencia de radioaficionado válida. Ubuntu Touch pausa las apps en segundo plano; para seguir escuchando con la pantalla apagada, excluye ubDMR de la suspensión (UT Tweak Tool → Apps &amp; Scopes).</translation>
+      <source>Transmitting needs a valid amateur radio licence. Ubuntu Touch pauses apps in the background; to keep listening with the screen off, exempt UTDMR from suspension (UT Tweak Tool → Apps &amp; Scopes).</source>
+      <translation>Transmitir requiere una licencia de radioaficionado válida. Ubuntu Touch pausa las apps en segundo plano; para seguir escuchando con la pantalla apagada, excluye UTDMR de la suspensión (UT Tweak Tool → Apps &amp; Scopes).</translation>
     </message>
   </context>
   <context>

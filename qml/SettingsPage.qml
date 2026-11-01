@@ -180,7 +180,7 @@ Flickable {
             color: app.colorSecondaryText
             text: qsTr("Transmitting needs a valid amateur radio licence. "
                        + "Ubuntu Touch pauses apps in the background; to keep listening "
-                       + "with the screen off, exempt ubDMR from suspension "
+                       + "with the screen off, exempt UTDMR from suspension "
                        + "(UT Tweak Tool → Apps & Scopes).")
         }
     }

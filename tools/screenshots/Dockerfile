@@ -1,4 +1,4 @@
-# Desktop build of ubDMR for the README screenshots (Qt 5.12 as on the phone).
+# Desktop build of UTDMR for the README screenshots (Qt 5.12 as on the phone).
 FROM ubuntu:20.04
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends \

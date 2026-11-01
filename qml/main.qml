@@ -14,7 +14,7 @@ ApplicationWindow {
     visible: true
     width: Screen.width
     height: Screen.height
-    title: "ubDMR"
+    title: "UTDMR"
     color: colorBackground
 
     // --- Scaling -----------------------------------------------------------

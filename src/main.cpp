@@ -27,7 +27,7 @@ static void logToFile(QtMsgType, const QMessageLogContext &, const QString &mess
     static const QString path = [] {
         const QString dir = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
         QDir().mkpath(dir);
-        return dir + QStringLiteral("/ubdmr.log");
+        return dir + QStringLiteral("/utdmr.log");
     }();
     QFile file(path);
     if (file.open(QIODevice::Append | QIODevice::Text)) {
@@ -56,10 +56,10 @@ int main(int argc, char *argv[])
     QGuiApplication app(argc, argv);
     // Organisation = click package name: QSettings and AppDataLocation then
     // land in the directories AppArmor lets the app write.
-    app.setOrganizationName(QStringLiteral("ubdmr"));
-    app.setApplicationName(QStringLiteral("ubDMR"));
+    app.setOrganizationName(QStringLiteral("utdmr"));
+    app.setApplicationName(QStringLiteral("UTDMR"));
     qInstallMessageHandler(logToFile);
-    qDebug() << "=== ubDMR starting ===";
+    qDebug() << "=== UTDMR starting ===";
 
     QQmlApplicationEngine engine;
     auto *language = new LanguageManager(&engine);
@@ -70,9 +70,9 @@ int main(int argc, char *argv[])
                                              new SystemTheme(&engine));
     // Owned by the engine so it outlives every QML binding during shutdown.
     auto *radio = new RadioController(&engine);
-    qmlRegisterUncreatableType<LastHeardModel>("ubDMR", 1, 0, "LastHeardModel",
+    qmlRegisterUncreatableType<LastHeardModel>("UTDMR", 1, 0, "LastHeardModel",
                                                QStringLiteral("Provided by Radio.lastHeard"));
-    qmlRegisterUncreatableType<IdLookup>("ubDMR", 1, 0, "IdLookup",
+    qmlRegisterUncreatableType<IdLookup>("UTDMR", 1, 0, "IdLookup",
                                          QStringLiteral("Provided by Radio.lookup"));
     engine.rootContext()->setContextProperty(QStringLiteral("Radio"), radio);
     engine.rootContext()->setContextProperty(QStringLiteral("gridUnitPx"), gridUnitPx());

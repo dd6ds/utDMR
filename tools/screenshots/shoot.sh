@@ -1,11 +1,11 @@
 #!/bin/bash
-# Takes the README screenshots with fictional data only: builds ubDMR for the
+# Takes the README screenshots with fictional data only: builds UTDMR for the
 # desktop, starts tools/demo_server.py as a stand-in BrandMeister master and
 # captures each page in an Xvfb screen. Run without network so nothing is
 # looked up on radioid.net:
 #
-#   docker build -t ubdmr-shots tools/screenshots
-#   docker run --rm --network none -v "$PWD":/src ubdmr-shots \
+#   docker build -t utdmr-shots tools/screenshots
+#   docker run --rm --network none -v "$PWD":/src utdmr-shots \
 #       bash /src/tools/screenshots/shoot.sh
 #
 # Writes docs/screenshots/*.png.
@@ -28,7 +28,7 @@ tab() { xdotool mousemove $(( W*$1/7 + W/14 )) $((H-20)) click 1; sleep 2; }
 shot() { import -window root "$OUT/$1.png"; }
 
 # Lookup cache with fictional stations, so the app shows callsigns offline.
-DATA=~/.local/share/ubdmr/ubDMR; mkdir -p $DATA ~/.config/ubdmr
+DATA=~/.local/share/utdmr/UTDMR; mkdir -p $DATA ~/.config/utdmr
 cat > $DATA/operators.json <<'J'
 {"2629901":{"callsign":"DL0AAA","fname":"Anna","city":"Musterstadt","country":"Germany"},
  "2629902":{"callsign":"DL0BBB","fname":"Bernd","city":"Beispielhausen","country":"Germany"},
@@ -45,11 +45,11 @@ MSGS='[{"key":"p2629901","peer":2629901,"group":false,"outgoing":false,"from":26
 esc() { echo "$1" | sed 's/\\/\\\\/g; s/"/\\"/g'; }
 
 run() {   # $1 = theme
-  rm -f /tmp/demo_quiet; pkill -f demo_server.py 2>/dev/null || true; pkill ubdmr 2>/dev/null || true; sleep 1
+  rm -f /tmp/demo_quiet; pkill -f demo_server.py 2>/dev/null || true; pkill utdmr 2>/dev/null || true; sleep 1
   printf '[General]\nautoConnect=true\nhost=2621.master.brandmeister.network\nport=54006\ndmrId=1234567\npassword=demo\ncallsign=N0CALL\nvocoder=builtin\ntalkgroup=262\nthemeMode=%s\ncontacts="%s"\nmessages="%s"\nunreadMessages="{\\"g262\\":1}"\n' \
-    "$1" "$(esc "$CONTACTS")" "$(esc "$MSGS")" > ~/.config/ubdmr/ubDMR.conf
+    "$1" "$(esc "$CONTACTS")" "$(esc "$MSGS")" > ~/.config/utdmr/UTDMR.conf
   python3 $HERE/demo_server.py 400 &
-  LANG=en_US.UTF-8 GRID_UNIT_PX=9 QT_QPA_PLATFORM=xcb ./ubdmr > /work/app_$1.log 2>&1 &
+  LANG=en_US.UTF-8 GRID_UNIT_PX=9 QT_QPA_PLATFORM=xcb ./utdmr > /work/app_$1.log 2>&1 &
   sleep 22   # login, three short calls, one private call, then the long call
 }
 
@@ -70,7 +70,7 @@ fi
 run dark
 tab 0; shot radio_dark
 tab 3; xdotool mousemove 270 ${CHAT_ROW_Y:-160} click 1; sleep 2; shot chat_dark
-pkill ubdmr || true
+pkill utdmr || true
 
 cd "$OUT"
 for f in *.png; do mogrify -strip "$f"; done

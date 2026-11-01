@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="ubdmr.png" alt="ubDMR icon" width="128">
+  <img src="utdmr.png" alt="UTDMR icon" width="128">
 </p>
 
-# ubDMR
+# UTDMR
 
 A BrandMeister DMR client for Ubuntu Touch, in the spirit of HamTalk and
 VoxDMR: monitor talkgroups, see who is talking, and talk back with
@@ -84,16 +84,16 @@ takes effect on the next *Connect*.
 
 ## Translations
 
-Texts are written in English inside `qsTr()` / `tr()`; `i18n/ubdmr_<lang>.ts`
+Texts are written in English inside `qsTr()` / `tr()`; `i18n/utdmr_<lang>.ts`
 hold the translations and are compiled into the app. After changing texts,
 refresh the files and translate the new entries (Qt Linguist or by hand):
 
 ```bash
 docker run --rm -v "$PWD":/w -w /w clickable/amd64-20.04-arm64 \
-    sh -c 'for l in de fr es it nl; do lupdate -no-obsolete src qml -ts i18n/ubdmr_$l.ts; done'
+    sh -c 'for l in de fr es it nl; do lupdate -no-obsolete src qml -ts i18n/utdmr_$l.ts; done'
 ```
 
-A new language only needs a new `i18n/ubdmr_<code>.ts`; it appears in the
+A new language only needs a new `i18n/utdmr_<code>.ts`; it appears in the
 language list automatically.
 
 ## Building
@@ -118,8 +118,8 @@ The README screenshots are taken in a desktop build with fictional data and
 no network access:
 
 ```bash
-docker build -t ubdmr-shots tools/screenshots
-docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src ubdmr-shots \
+docker build -t utdmr-shots tools/screenshots
+docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src utdmr-shots \
     bash /src/tools/screenshots/shoot.sh      # writes docs/screenshots/
 ```
 
@@ -178,7 +178,7 @@ docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src ubdmr-shots \
   `Connections` uses the `onSignal:` form.
 - **Lomiri suspends background apps**, which stops audio and lets the
   BrandMeister session time out. The app logs in again on resume. To keep
-  listening with the screen off, exempt ubDMR from suspension in
+  listening with the screen off, exempt UTDMR from suspension in
   *UT Tweak Tool → Apps & Scopes*.
 - **Permissions:** `networking` (BrandMeister, vocoder, lookups), `audio`
   (speaker) and `microphone` (PTT). Ubuntu Touch asks for the microphone on
@@ -190,14 +190,14 @@ docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src ubdmr-shots \
 - **Dark mode detection** reads `~/.config/lomiri-ui-toolkit/theme.ini`,
   which the confined app may read.
 - Settings, including the hotspot password, are stored in plain text in
-  `~/.config/ubdmr/ubDMR.conf` on the phone.
+  `~/.config/utdmr/UTDMR.conf` on the phone.
 
 ## Debugging
 
 ```bash
 adb shell 'journalctl --user -f | grep -a -E "Rewind|Radio|Ambe|Audio"'
-adb shell 'cat ~/.local/share/ubdmr/ubDMR/ubdmr.log'
-adb shell 'dmesg | grep ubdmr | grep DENIED'      # AppArmor denials
+adb shell 'cat ~/.local/share/utdmr/UTDMR/utdmr.log'
+adb shell 'dmesg | grep utdmr | grep DENIED'      # AppArmor denials
 ```
 
 ## Licence

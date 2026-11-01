@@ -1,6 +1,6 @@
 // The UI language as QML sees it ("Language"): follows the phone's language
 // unless the user picked another one, and switches the running UI at once.
-// Translations are embedded as :/i18n/ubdmr_<code>.qm.
+// Translations are embedded as :/i18n/utdmr_<code>.qm.
 
 #ifndef LANGUAGEMANAGER_H
 #define LANGUAGEMANAGER_H

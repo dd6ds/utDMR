@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="nl_NL">
+<TS version="2.1" language="de_DE">
   <context>
     <name>ActivityCard</name>
     <message>
       <location filename="../qml/ActivityCard.qml" line="23" />
       <source>Private call to %1</source>
-      <translation>Privé-oproep naar %1</translation>
+      <translation>Privatruf an %1</translation>
     </message>
     <message>
       <location filename="../qml/ActivityCard.qml" line="44" />
       <source>No activity yet</source>
-      <translation>Nog geen activiteit</translation>
+      <translation>Noch keine Aktivität</translation>
     </message>
     <message>
       <location filename="../qml/ActivityCard.qml" line="79" />
       <source>Transmitting</source>
-      <translation>Zenden</translation>
+      <translation>Senden</translation>
     </message>
     <message>
       <location filename="../qml/ActivityCard.qml" line="79" />
       <source>Receiving</source>
-      <translation>Ontvangen</translation>
+      <translation>Empfang</translation>
     </message>
   </context>
   <context>
@@ -29,17 +29,17 @@
     <message>
       <location filename="../src/ambeservervocoder.cpp" line="54" />
       <source>Cannot resolve vocoder %1</source>
-      <translation>Vocoder %1 niet te vinden</translation>
+      <translation>Vocoder %1 nicht auflösbar</translation>
     </message>
     <message>
       <location filename="../src/ambeservervocoder.cpp" line="67" />
       <source>No answer from vocoder %1:%2</source>
-      <translation>Geen antwoord van vocoder %1:%2</translation>
+      <translation>Keine Antwort vom Vocoder %1:%2</translation>
     </message>
     <message>
       <location filename="../src/ambeservervocoder.cpp" line="140" />
       <source>Vocoder rejected the DMR rate</source>
-      <translation>Vocoder weigert de DMR-snelheid</translation>
+      <translation>Vocoder lehnt die DMR-Rate ab</translation>
     </message>
   </context>
   <context>
@@ -47,22 +47,22 @@
     <message>
       <location filename="../qml/ChatPage.qml" line="35" />
       <source>Write to a contact…</source>
-      <translation>Schrijf naar een contact…</translation>
+      <translation>An Kontakt schreiben…</translation>
     </message>
     <message>
       <location filename="../qml/ChatPage.qml" line="77" />
       <source>Save stations on the Contacts page to write to them.</source>
-      <translation>Sla stations op bij Contacten om ze te schrijven.</translation>
+      <translation>Stationen auf der Kontakte-Seite speichern, um ihnen zu schreiben.</translation>
     </message>
     <message>
       <location filename="../qml/ChatPage.qml" line="81" />
       <source>Contacts</source>
-      <translation>Contacten</translation>
+      <translation>Kontakte</translation>
     </message>
     <message>
       <location filename="../qml/ChatPage.qml" line="98" />
       <source>No messages yet.</source>
-      <translation>Nog geen berichten.</translation>
+      <translation>Noch keine Nachrichten.</translation>
     </message>
   </context>
   <context>
@@ -71,22 +71,22 @@
       <location filename="../qml/ChatView.qml" line="26" />
       <location filename="../qml/ChatView.qml" line="88" />
       <source>Offline: connect to send messages.</source>
-      <translation>Offline: verbind om te verzenden.</translation>
+      <translation>Offline: zum Senden verbinden.</translation>
     </message>
     <message>
       <location filename="../qml/ChatView.qml" line="34" />
       <source>The message could not be sent.</source>
-      <translation>Het bericht kon niet worden verzonden.</translation>
+      <translation>Die Nachricht konnte nicht gesendet werden.</translation>
     </message>
     <message>
       <location filename="../qml/ChatView.qml" line="66" />
       <source>Message</source>
-      <translation>Bericht</translation>
+      <translation>Nachricht</translation>
     </message>
     <message>
       <location filename="../qml/ChatView.qml" line="77" />
       <source>Send</source>
-      <translation>Verzenden</translation>
+      <translation>Senden</translation>
     </message>
   </context>
   <context>
@@ -94,37 +94,37 @@
     <message>
       <location filename="../qml/ContactsPage.qml" line="50" />
       <source>Callsign or DMR ID</source>
-      <translation>Roepnaam of DMR-ID</translation>
+      <translation>Rufzeichen oder DMR-ID</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="55" />
       <source>Search</source>
-      <translation>Zoeken</translation>
+      <translation>Suchen</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="66" />
       <source>Searching…</source>
-      <translation>Zoeken…</translation>
+      <translation>Suche…</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="76" />
       <source>Saved</source>
-      <translation>Opgeslagen</translation>
+      <translation>Gespeichert</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="76" />
       <source>Save</source>
-      <translation>Opslaan</translation>
+      <translation>Speichern</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="85" />
       <source>Contacts</source>
-      <translation>Contacten</translation>
+      <translation>Kontakte</translation>
     </message>
     <message>
       <location filename="../qml/ContactsPage.qml" line="93" />
       <source>No contacts yet. Search for a callsign above and save it.</source>
-      <translation>Nog geen contacten. Zoek hierboven een roepnaam en sla die op.</translation>
+      <translation>Noch keine Kontakte. Oben nach einem Rufzeichen suchen und speichern.</translation>
     </message>
   </context>
   <context>
@@ -132,12 +132,12 @@
     <message>
       <location filename="../qml/EchoPage.qml" line="27" />
       <source>Hold PTT, say a few words and release. The echo plays your transmission back a moment later.</source>
-      <translation>Houd PTT ingedrukt, zeg een paar woorden en laat los. De echo speelt je uitzending kort daarna terug.</translation>
+      <translation>PTT halten, ein paar Worte sprechen und loslassen. Das Echo spielt deine Aussendung kurz darauf zurück.</translation>
     </message>
     <message>
       <location filename="../qml/EchoPage.qml" line="48" />
       <source>Private call</source>
-      <translation>Privé-oproep</translation>
+      <translation>Privatruf</translation>
     </message>
   </context>
   <context>
@@ -145,7 +145,7 @@
     <message>
       <location filename="../qml/LanguageBox.qml" line="11" />
       <source>System language</source>
-      <translation>Systeemtaal</translation>
+      <translation>Systemsprache</translation>
     </message>
   </context>
   <context>
@@ -153,12 +153,12 @@
     <message>
       <location filename="../qml/LastHeardPage.qml" line="16" />
       <source>Nothing heard yet</source>
-      <translation>Nog niets gehoord</translation>
+      <translation>Noch nichts gehört</translation>
     </message>
     <message>
       <location filename="../qml/LastHeardPage.qml" line="55" />
       <source>Private call</source>
-      <translation>Privé-oproep</translation>
+      <translation>Privatruf</translation>
     </message>
     <message>
       <location filename="../qml/LastHeardPage.qml" line="71" />
@@ -176,57 +176,57 @@
     <message>
       <location filename="../qml/MicGainControl.qml" line="31" />
       <source>Speak as you would on air: the bar should reach green, but not red.</source>
-      <translation>Spreek zoals in de lucht: de balk moet groen halen, maar niet rood.</translation>
+      <translation>Sprich wie beim Funken: Der Balken sollte Grün erreichen, aber nicht Rot.</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="33" />
       <source>Too loud: lower the gain.</source>
-      <translation>Te luid: verlaag de versterking.</translation>
+      <translation>Zu laut: Verstärkung verringern.</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="35" />
       <source>Good level.</source>
-      <translation>Goed niveau.</translation>
+      <translation>Guter Pegel.</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="37" />
       <source>Too quiet: raise the gain.</source>
-      <translation>Te zacht: verhoog de versterking.</translation>
+      <translation>Zu leise: Verstärkung erhöhen.</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="38" />
       <source>Hardly any signal: speak, or check the microphone.</source>
-      <translation>Nauwelijks signaal: spreek, of controleer de microfoon.</translation>
+      <translation>Kaum Signal: sprechen oder Mikrofon prüfen.</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="45" />
       <source>Microphone gain</source>
-      <translation>Microfoonversterking</translation>
+      <translation>Mikrofonverstärkung</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="156" />
       <source>quieter</source>
-      <translation>zachter</translation>
+      <translation>leiser</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="162" />
       <source>louder</source>
-      <translation>luider</translation>
+      <translation>lauter</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="171" />
       <source>Level</source>
-      <translation>Niveau</translation>
+      <translation>Pegel</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="193" />
       <source>Stop microphone test</source>
-      <translation>Microfoontest stoppen</translation>
+      <translation>Mikrofontest beenden</translation>
     </message>
     <message>
       <location filename="../qml/MicGainControl.qml" line="194" />
       <source>Test microphone (no transmission)</source>
-      <translation>Microfoon testen (zonder uitzenden)</translation>
+      <translation>Mikrofon testen (ohne Senden)</translation>
     </message>
   </context>
   <context>
@@ -247,18 +247,18 @@
     <message>
       <location filename="../src/radiocontroller.cpp" line="97" />
       <source>Server, DMR ID and password are required</source>
-      <translation>Server, DMR-ID en wachtwoord zijn nodig</translation>
+      <translation>Server, DMR-ID und Passwort werden benötigt</translation>
     </message>
     <message>
       <location filename="../src/radiocontroller_tx.cpp" line="30" />
       <source>Not ready to transmit</source>
-      <translation>Niet klaar om te zenden</translation>
+      <translation>Nicht sendebereit</translation>
     </message>
     <message>
       <location filename="../src/radiocontroller_tx.cpp" line="46" />
       <location filename="../src/radiocontroller_tx.cpp" line="144" />
       <source>Microphone not available</source>
-      <translation>Microfoon niet beschikbaar</translation>
+      <translation>Mikrofon nicht verfügbar</translation>
     </message>
   </context>
   <context>
@@ -271,7 +271,7 @@
     <message>
       <location filename="../qml/RadioPage.qml" line="18" />
       <source>Connecting…</source>
-      <translation>Verbinden…</translation>
+      <translation>Verbinde…</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="19" />
@@ -281,32 +281,32 @@
     <message>
       <location filename="../qml/RadioPage.qml" line="22" />
       <source>AMBEserver ready</source>
-      <translation>AMBEserver gereed</translation>
+      <translation>AMBEserver bereit</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="23" />
       <source>no AMBEserver</source>
-      <translation>geen AMBEserver</translation>
+      <translation>kein AMBEserver</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="66" />
       <source>Listening to %1</source>
-      <translation>Luisteren naar %1</translation>
+      <translation>Höre %1</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="76" />
       <source>Talkgroup</source>
-      <translation>Spreekgroep</translation>
+      <translation>Talkgroup</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="83" />
       <source>Listen</source>
-      <translation>Luisteren</translation>
+      <translation>Hören</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="123" />
       <source>Private call to</source>
-      <translation>Privé-oproep naar</translation>
+      <translation>Privatruf an</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="128" />
@@ -316,22 +316,22 @@
     <message>
       <location filename="../qml/RadioPage.qml" line="139" />
       <source>Reply to %1</source>
-      <translation>%1 beantwoorden</translation>
+      <translation>%1 antworten</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="150" />
       <source>Talk to %1</source>
-      <translation>Spreken met %1</translation>
+      <translation>Sprechen mit %1</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="151" />
       <source>Talk on %1</source>
-      <translation>Spreken op %1</translation>
+      <translation>Sprechen auf %1</translation>
     </message>
     <message>
       <location filename="../qml/RadioPage.qml" line="152" />
       <source>Choose where to talk</source>
-      <translation>Kies waar je spreekt</translation>
+      <translation>Ziel zum Sprechen wählen</translation>
     </message>
   </context>
   <context>
@@ -339,27 +339,27 @@
     <message>
       <location filename="../src/rewindclient.cpp" line="108" />
       <source>Cannot resolve %1, no network? Retrying…</source>
-      <translation>%1 niet te vinden, geen netwerk? Opnieuw proberen…</translation>
+      <translation>%1 nicht auflösbar, kein Netz? Neuer Versuch…</translation>
     </message>
     <message>
       <location filename="../src/rewindclient.cpp" line="138" />
       <source>Login rejected: check DMR ID and hotspot password</source>
-      <translation>Aanmelding geweigerd: controleer DMR-ID en hotspotwachtwoord</translation>
+      <translation>Anmeldung abgelehnt: DMR-ID und Hotspot-Passwort prüfen</translation>
     </message>
     <message>
       <location filename="../src/rewindclient.cpp" line="175" />
       <source>Server closed the session</source>
-      <translation>Server heeft de sessie gesloten</translation>
+      <translation>Server hat die Sitzung beendet</translation>
     </message>
     <message>
       <location filename="../src/rewindclient.cpp" line="182" />
       <source>Talkgroup busy</source>
-      <translation>Spreekgroep bezet</translation>
+      <translation>Talkgroup belegt</translation>
     </message>
     <message>
       <location filename="../src/rewindclient.cpp" line="185" />
       <source>Server refused the call</source>
-      <translation>Server heeft de oproep geweigerd</translation>
+      <translation>Server hat den Ruf abgelehnt</translation>
     </message>
   </context>
   <context>
@@ -367,27 +367,27 @@
     <message>
       <location filename="../qml/SettingsPage.qml" line="21" />
       <source>Language</source>
-      <translation>Taal</translation>
+      <translation>Sprache</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="27" />
       <source>Appearance</source>
-      <translation>Weergave</translation>
+      <translation>Darstellung</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="30" />
       <source>Like the phone</source>
-      <translation>Zoals de telefoon</translation>
+      <translation>Wie das Telefon</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="31" />
       <source>Light</source>
-      <translation>Licht</translation>
+      <translation>Hell</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="32" />
       <source>Dark</source>
-      <translation>Donker</translation>
+      <translation>Dunkel</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="48" />
@@ -397,12 +397,12 @@
     <message>
       <location filename="../qml/SettingsPage.qml" line="50" />
       <source>Master server</source>
-      <translation>Masterserver</translation>
+      <translation>Master-Server</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="58" />
       <source>Port</source>
-      <translation>Poort</translation>
+      <translation>Port</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="67" />
@@ -412,12 +412,12 @@
     <message>
       <location filename="../qml/SettingsPage.qml" line="76" />
       <source>Callsign</source>
-      <translation>Roepnaam</translation>
+      <translation>Rufzeichen</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="84" />
       <source>Hotspot password (BrandMeister SelfCare)</source>
-      <translation>Hotspotwachtwoord (BrandMeister SelfCare)</translation>
+      <translation>Hotspot-Passwort (BrandMeister SelfCare)</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="93" />
@@ -427,37 +427,37 @@
     <message>
       <location filename="../qml/SettingsPage.qml" line="98" />
       <source>Built in (no extra hardware)</source>
-      <translation>Ingebouwd (geen extra hardware)</translation>
+      <translation>Eingebaut (ohne Zusatzhardware)</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="109" />
       <source>AMBEserver (DV3000/ThumbDV, better sound)</source>
-      <translation>AMBEserver (DV3000/ThumbDV, beter geluid)</translation>
+      <translation>AMBEserver (DV3000/ThumbDV, besserer Klang)</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="123" />
       <source>AMBEserver host</source>
-      <translation>AMBEserver-host</translation>
+      <translation>AMBEserver-Host</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="132" />
       <source>UDP port</source>
-      <translation>UDP-poort</translation>
+      <translation>UDP-Port</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="142" />
       <source>Microphone</source>
-      <translation>Microfoon</translation>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="153" />
       <source>Connect when the app starts</source>
-      <translation>Verbinden bij het starten</translation>
+      <translation>Beim App-Start verbinden</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="165" />
       <source>Disconnect</source>
-      <translation>Verbreken</translation>
+      <translation>Trennen</translation>
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="165" />
@@ -466,8 +466,8 @@
     </message>
     <message>
       <location filename="../qml/SettingsPage.qml" line="181" />
-      <source>Transmitting needs a valid amateur radio licence. Ubuntu Touch pauses apps in the background; to keep listening with the screen off, exempt ubDMR from suspension (UT Tweak Tool → Apps &amp; Scopes).</source>
-      <translation>Zenden vereist een geldige zendvergunning. Ubuntu Touch pauzeert apps op de achtergrond; om met het scherm uit te blijven luisteren, sluit ubDMR uit van pauzeren (UT Tweak Tool → Apps &amp; Scopes).</translation>
+      <source>Transmitting needs a valid amateur radio licence. Ubuntu Touch pauses apps in the background; to keep listening with the screen off, exempt UTDMR from suspension (UT Tweak Tool → Apps &amp; Scopes).</source>
+      <translation>Senden erfordert eine gültige Amateurfunklizenz. Ubuntu Touch pausiert Apps im Hintergrund; um bei ausgeschaltetem Bildschirm weiter zu hören, UTDMR von der Pausierung ausnehmen (UT Tweak Tool → Apps &amp; Scopes).</translation>
     </message>
   </context>
   <context>
@@ -475,17 +475,17 @@
     <message>
       <location filename="../qml/TalkgroupsPage.qml" line="29" />
       <source>Talkgroup number</source>
-      <translation>Spreekgroepnummer</translation>
+      <translation>Talkgroup-Nummer</translation>
     </message>
     <message>
       <location filename="../qml/TalkgroupsPage.qml" line="35" />
       <source>Add</source>
-      <translation>Toevoegen</translation>
+      <translation>Hinzufügen</translation>
     </message>
     <message>
       <location filename="../qml/TalkgroupsPage.qml" line="53" />
       <source>No favourite talkgroups yet. Add one above or with ☆ on the radio page.</source>
-      <translation>Nog geen favoriete spreekgroepen. Voeg er hierboven een toe of met ☆ op de radiopagina.</translation>
+      <translation>Noch keine Lieblings-Talkgroups. Oben eine hinzufügen oder mit ☆ auf der Funkseite.</translation>
     </message>
   </context>
   <context>
@@ -493,17 +493,17 @@
     <message>
       <location filename="../qml/main.qml" line="116" />
       <source>BrandMeister parrot (worldwide)</source>
-      <translation>BrandMeister-papegaai (wereldwijd)</translation>
+      <translation>BrandMeister-Papagei (weltweit)</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="117" />
       <source>Parrot Germany</source>
-      <translation>Papegaai Duitsland</translation>
+      <translation>Papagei Deutschland</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="244" />
       <source>Unknown</source>
-      <translation>Onbekend</translation>
+      <translation>Unbekannt</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="250" />
@@ -513,12 +513,12 @@
     <message>
       <location filename="../qml/main.qml" line="267" />
       <source>Radio</source>
-      <translation>Radio</translation>
+      <translation>Funk</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="268" />
       <source>TGs</source>
-      <translation>TG's</translation>
+      <translation>TGs</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="271" />
@@ -533,12 +533,12 @@
     <message>
       <location filename="../qml/main.qml" line="275" />
       <source>Contacts</source>
-      <translation>Contacten</translation>
+      <translation>Kontakte</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="276" />
       <source>Heard</source>
-      <translation>Gehoord</translation>
+      <translation>Gehört</translation>
     </message>
     <message>
       <location filename="../qml/main.qml" line="269" />
