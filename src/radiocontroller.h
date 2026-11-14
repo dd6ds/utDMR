@@ -17,6 +17,7 @@
 #include "audiorecorder.h"
 #include "idlookup.h"
 #include "lastheardmodel.h"
+#include "recentstationsmodel.h"
 #include "rewindclient.h"
 #include "softwarevocoder.h"
 
@@ -39,6 +40,7 @@ class RadioController : public QObject
     Q_PROPERTY(int maxTextLength READ maxTextLength CONSTANT)
     Q_PROPERTY(int lastPrivateCaller READ lastPrivateCaller NOTIFY lastPrivateCallerChanged)
     Q_PROPERTY(LastHeardModel *lastHeard READ lastHeard CONSTANT)
+    Q_PROPERTY(RecentStationsModel *recentStations READ recentStations CONSTANT)
     Q_PROPERTY(IdLookup *lookup READ lookup CONSTANT)
     // Microphone: gain in dB (stored), level of the last frames in dB full
     // scale with a falling peak, whether the limiter is working, and the
@@ -78,6 +80,7 @@ public:
     int maxTextLength() const { return kMaxTextLength; }
     int lastPrivateCaller() const { return int(m_lastPrivateCaller); }
     LastHeardModel *lastHeard() { return &m_lastHeard; }
+    RecentStationsModel *recentStations() { return &m_recentStations; }
     IdLookup *lookup() { return &m_lookup; }
     double micGainDb() const { return m_micGainDb; }
     void setMicGainDb(double db);
@@ -147,6 +150,7 @@ private:
     AudioRecorder m_recorder;
     IdLookup m_lookup;
     LastHeardModel m_lastHeard;
+    RecentStationsModel m_recentStations{&m_lastHeard};
 
     QVariantMap m_settings;
     QString m_statusText;

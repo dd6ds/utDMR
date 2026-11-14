@@ -304,34 +304,42 @@
       <translation>Luisteren</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="123" />
+      <location filename="../qml/RadioPage.qml" line="128" />
       <source>Private call to</source>
       <translation>Privé-oproep naar</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="128" />
+      <location filename="../qml/RadioPage.qml" line="133" />
       <source>DMR ID</source>
       <translation>DMR-ID</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="139" />
+      <location filename="../qml/RadioPage.qml" line="144" />
       <source>Reply to %1</source>
       <translation>%1 beantwoorden</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="150" />
+      <location filename="../qml/RadioPage.qml" line="155" />
       <source>Talk to %1</source>
       <translation>Spreken met %1</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="151" />
+      <location filename="../qml/RadioPage.qml" line="156" />
       <source>Talk on %1</source>
       <translation>Spreken op %1</translation>
     </message>
     <message>
-      <location filename="../qml/RadioPage.qml" line="152" />
+      <location filename="../qml/RadioPage.qml" line="157" />
       <source>Choose where to talk</source>
       <translation>Kies waar je spreekt</translation>
+    </message>
+  </context>
+  <context>
+    <name>RecentStations</name>
+    <message>
+      <location filename="../qml/RecentStations.qml" line="14" />
+      <source>Recently heard</source>
+      <translation>Recent gehoord</translation>
     </message>
   </context>
   <context>

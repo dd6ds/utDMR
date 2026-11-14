@@ -112,6 +112,11 @@ Flickable {
             Layout.fillWidth: true
         }
 
+        RecentStations {
+            app: page.app
+            Layout.fillWidth: true
+        }
+
         RowLayout {
             Layout.fillWidth: true
             CheckBox {

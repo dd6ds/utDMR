@@ -29,10 +29,14 @@ from a local stand-in server (`tools/screenshots/`), not from the network.
   (Rewind protocol, UDP port 54006).
 - Monitors one talkgroup at a time, with favourites for quick switching.
 - Receives private calls to your own DMR ID; *Reply* calls back.
-- Push-to-talk to the talkgroup or privately to any DMR ID.
+- Push-to-talk to the talkgroup or privately to any DMR ID. Lifting the
+  finger for less than 0.3 s does not end the transmission, so a touchscreen
+  that briefly loses contact does not cut you off.
 - Shows callsign, name and location of the talking station (radioid.net) and
   talkgroup names (BrandMeister API), cached on the phone.
 - *Last heard* list of the recent calls; tap a station to call it privately.
+  The *Radio* page shows the last three different stations heard, with
+  callsign and name.
 - *Echo* page: talk to an echo service (BrandMeister parrot 9990 or 262997)
   and hear yourself back. The PTT button shows a shrinking ring and
   the time left before the 3-minute transmit time-out.
@@ -136,6 +140,7 @@ docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src utdmr-shots \
 | `src/audioplayer.*`, `src/audiorecorder.*` | Speaker with jitter buffer, microphone in 20 ms frames |
 | `src/idlookup.*` | radioid.net and BrandMeister talkgroup names, disk cache, station search |
 | `src/lastheardmodel.*` | Recent calls for QML |
+| `src/recentstationsmodel.*` | Last three different callers, for the radio page |
 | `src/systemtheme.*` | `SystemTheme` in QML: watches the phone's Lomiri theme (dark or not) |
 | `src/languagemanager.*` | `Language` in QML: system or chosen UI language, live switching |
 | `src/radiocontroller*.cpp` | `Radio` in QML: ties it all together; `_tx` holds transmitting |

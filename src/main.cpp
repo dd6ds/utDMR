@@ -72,6 +72,8 @@ int main(int argc, char *argv[])
     auto *radio = new RadioController(&engine);
     qmlRegisterUncreatableType<LastHeardModel>("UTDMR", 1, 0, "LastHeardModel",
                                                QStringLiteral("Provided by Radio.lastHeard"));
+    qmlRegisterUncreatableType<RecentStationsModel>(
+        "UTDMR", 1, 0, "RecentStationsModel", QStringLiteral("Provided by Radio.recentStations"));
     qmlRegisterUncreatableType<IdLookup>("UTDMR", 1, 0, "IdLookup",
                                          QStringLiteral("Provided by Radio.lookup"));
     engine.rootContext()->setContextProperty(QStringLiteral("Radio"), radio);

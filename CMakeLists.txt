@@ -60,6 +60,8 @@ add_executable(utdmr
     src/radiocontroller.cpp
     src/radiocontroller_tx.cpp
     src/radiocontroller.h
+    src/recentstationsmodel.cpp
+    src/recentstationsmodel.h
     src/rewindclient.cpp
     src/rewindclient_text.cpp
     src/rewindclient.h
