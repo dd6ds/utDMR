@@ -87,11 +87,29 @@ Item {
         }
     }
 
+    // A finger resting on the button loses contact for a moment now and then;
+    // only a release that lasts this long ends the transmission.
+    readonly property int releaseGraceMs: 300
+
+    Timer {
+        id: releaseTimer
+        interval: ptt.releaseGraceMs
+        onTriggered: ptt.releasedUp()
+    }
+
     MouseArea {
         anchors.fill: parent
         enabled: ptt.ready
-        onPressed: ptt.pressedDown()
-        onReleased: ptt.releasedUp()
-        onCanceled: ptt.releasedUp()
+        // Without this a finger that slides a little starts scrolling the
+        // page, which cancels the touch and with it the transmission.
+        preventStealing: true
+        onPressed: {
+            var stillSending = releaseTimer.running && Radio.transmitting
+            releaseTimer.stop()
+            if (!stillSending)
+                ptt.pressedDown()
+        }
+        onReleased: releaseTimer.restart()
+        onCanceled: releaseTimer.restart()
     }
 }
