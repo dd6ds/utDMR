@@ -30,7 +30,7 @@ constexpr int kLoginReplyMs = 8000;
 constexpr int kResolveRetryMs = 5000;
 // The server repeats the voice header three times; so do we.
 constexpr int kVoiceHeaderRepeats = 3;
-const QByteArray kDescription = QByteArrayLiteral("UTDMR 0.1.0 Ubuntu Touch");
+const QByteArray kDescription = QByteArrayLiteral("UTDMR 0.1.0b Ubuntu Touch");
 
 // Packet types (class + offset).
 enum : quint16 {
