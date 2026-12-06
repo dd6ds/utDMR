@@ -1,7 +1,7 @@
 {
   "name": "utdmr",
   "title": "UTDMR",
-  "version": "0.1.0b",
+  "version": "0.1.0c",
   "description": "BrandMeister DMR client for Ubuntu Touch",
   "maintainer": "Dennis Schneck DD6DS <dd6ds@eclipso.de>",
   "architecture": "$ENV{CLICK_ARCH}",
