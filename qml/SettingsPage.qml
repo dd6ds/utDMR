@@ -18,6 +18,11 @@ Flickable {
         width: page.width - 2 * app.spacingUnit
         spacing: app.gu * 0.6
 
+        // All radio buttons share this layout as parent, which would make them
+        // one exclusive set; each choice gets its own group instead.
+        ButtonGroup { id: themeGroup }
+        ButtonGroup { id: vocoderGroup }
+
         AppLabel { text: qsTr("Language"); font.bold: true; font.pixelSize: app.fontTitle }
         LanguageBox {
             app: page.app
@@ -34,6 +39,7 @@ Flickable {
             RadioButton {
                 id: themeChoice
                 Layout.fillWidth: true
+                ButtonGroup.group: themeGroup
                 // text must be set: without it the style centres the indicator.
                 text: modelData.label
                 checked: app.settings.themeMode === modelData.mode
@@ -95,6 +101,7 @@ Flickable {
         RadioButton {
             id: builtinVocoder
             Layout.fillWidth: true
+            ButtonGroup.group: vocoderGroup
             text: qsTr("Built in (no extra hardware)")
             checked: app.settings.vocoder !== "ambeserver"
             onToggled: if (checked) app.settings.vocoder = "builtin"
@@ -106,6 +113,7 @@ Flickable {
         RadioButton {
             id: serverVocoder
             Layout.fillWidth: true
+            ButtonGroup.group: vocoderGroup
             text: qsTr("AMBEserver (DV3000/ThumbDV, better sound)")
             checked: app.settings.vocoder === "ambeserver"
             onToggled: if (checked) app.settings.vocoder = "ambeserver"
