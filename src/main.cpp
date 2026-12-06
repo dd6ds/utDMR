@@ -1,7 +1,8 @@
 // Entry point: sets up logging, the UI language and the QML engine, and
 // exposes the radio backend (RadioController) and the language choice
 // (LanguageManager) and the phone's light/dark theme (SystemTheme) to QML
-// as "Radio", "Language" and "SystemTheme".
+// as "Radio", "Language" and "SystemTheme". The display stays on while the
+// app is in the foreground (DisplayKeeper).
 
 #include <QDateTime>
 #include <QDebug>
@@ -16,6 +17,7 @@
 
 #include <cstdio>
 
+#include "displaykeeper.h"
 #include "languagemanager.h"
 #include "radiocontroller.h"
 #include "systemtheme.h"
@@ -83,6 +85,11 @@ int main(int argc, char *argv[])
                      [radio](Qt::ApplicationState state) {
                          if (state == Qt::ApplicationActive)
                              radio->onApplicationActive();
+                     });
+    auto *display = new DisplayKeeper(&app);
+    QObject::connect(&app, &QGuiApplication::applicationStateChanged, display,
+                     [display](Qt::ApplicationState state) {
+                         display->setKeepOn(state == Qt::ApplicationActive);
                      });
 
     engine.load(QUrl(QStringLiteral("qrc:/qml/main.qml")));

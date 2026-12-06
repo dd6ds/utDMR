@@ -53,6 +53,8 @@ from a local stand-in server (`tools/screenshots/`), not from the network.
   ☆ on the radio page; they show up as quick buttons.
 - Light and dark appearance: follows the phone's theme (Lomiri SuruDark /
   Ambiance, live), or fixed in *Settings → Appearance*.
+- The screen does not turn off or lock while UTDMR is in the foreground, so
+  the audio keeps running and you can follow the QSO.
 - English, German, French, Spanish, Italian and Dutch. The app follows the
   phone's language; *Settings → Language* picks another one at once.
 
@@ -141,6 +143,7 @@ docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src utdmr-shots \
 | `src/idlookup.*` | radioid.net and BrandMeister talkgroup names, disk cache, station search |
 | `src/lastheardmodel.*` | Recent calls for QML |
 | `src/recentstationsmodel.*` | Last three different callers, for the radio page |
+| `src/displaykeeper.*` | Keeps the display on while the app is in the foreground (repowerd) |
 | `src/systemtheme.*` | `SystemTheme` in QML: watches the phone's Lomiri theme (dark or not) |
 | `src/languagemanager.*` | `Language` in QML: system or chosen UI language, live switching |
 | `src/radiocontroller*.cpp` | `Radio` in QML: ties it all together; `_tx` holds transmitting |
@@ -182,11 +185,14 @@ docker run --rm --network none -e PTT_Y=410 -v "$PWD":/src utdmr-shots \
 - **Build against Qt 5.12** (`ubuntu-sdk-20.04`): QML imports stop at 2.12,
   `Connections` uses the `onSignal:` form.
 - **Lomiri suspends background apps**, which stops audio and lets the
-  BrandMeister session time out. The app logs in again on resume. To keep
+  BrandMeister session time out. The app logs in again on resume. While it is
+  in the foreground it asks repowerd to keep the display on, so the screen
+  does not blank and lock in the middle of a QSO. To keep
   listening with the screen off, exempt UTDMR from suspension in
   *UT Tweak Tool → Apps & Scopes*.
 - **Permissions:** `networking` (BrandMeister, vocoder, lookups), `audio`
-  (speaker) and `microphone` (PTT). Ubuntu Touch asks for the microphone on
+  (speaker), `microphone` (PTT) and `keep-display-on` (no screen lock while
+  the app is open). Ubuntu Touch asks for the microphone on
   the first transmission.
 - **`QT_QUICK_CONTROLS_STYLE=Default` is set in `main.cpp`**, and `main.qml`
   sets the window palette from its colour properties (light and dark set).

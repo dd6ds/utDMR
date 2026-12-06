@@ -1,4 +1,4 @@
 {
   "policy_version": 20.04,
-  "policy_groups": ["networking", "audio", "microphone"]
+  "policy_groups": ["networking", "audio", "microphone", "keep-display-on"]
 }

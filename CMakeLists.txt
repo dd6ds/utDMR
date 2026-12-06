@@ -8,7 +8,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
-find_package(Qt5 COMPONENTS Core Gui Qml Quick Network Multimedia REQUIRED)
+find_package(Qt5 COMPONENTS Core Gui Qml Quick Network Multimedia DBus REQUIRED)
 
 # Translations: i18n/utdmr_<lang>.ts -> .qm, embedded as :/i18n/*.qm.
 # LanguageManager offers every embedded language and loads the chosen one.
@@ -49,6 +49,8 @@ add_executable(utdmr
     src/audioplayer.h
     src/audiorecorder.cpp
     src/audiorecorder.h
+    src/displaykeeper.cpp
+    src/displaykeeper.h
     src/fulllc.cpp
     src/fulllc.h
     src/idlookup.cpp
@@ -79,7 +81,7 @@ target_include_directories(utdmr PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_compile_options(utdmr PRIVATE -Wall -Wextra)
 
 target_link_libraries(utdmr
-    Qt5::Core Qt5::Gui Qt5::Qml Qt5::Quick Qt5::Network Qt5::Multimedia opendmr)
+    Qt5::Core Qt5::Gui Qt5::Qml Qt5::Quick Qt5::Network Qt5::Multimedia Qt5::DBus opendmr)
 
 # QML is compiled into the binary via qml.qrc and not installed separately.
 install(TARGETS utdmr RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX})
