@@ -2,7 +2,8 @@ import QtQuick 2.12
 import QtQuick.Controls 2.12
 import QtQuick.Layouts 1.12
 
-// Recent calls, newest first. Tapping a station prepares a private call to it.
+// Recent calls, newest first. Tapping a station prepares a private call to it,
+// a long press offers to save it as a contact.
 ListView {
     id: list
     property var app
@@ -17,10 +18,34 @@ ListView {
         color: app.colorSecondaryText
     }
 
+    Menu {
+        id: stationMenu
+        property int stationId: 0
+        property string callsign: ""
+        readonly property string displayName: app.stationName(stationId, callsign)
+        width: Math.min(list.width, app.gu * 30)
+
+        MenuItem {
+            enabled: !app.isContact(stationMenu.stationId)
+            text: enabled ? qsTr("Add %1 to contacts").arg(stationMenu.displayName)
+                          : qsTr("%1 is already a contact").arg(stationMenu.displayName)
+            onTriggered: app.addContact({
+                id: stationMenu.stationId,
+                callsign: stationMenu.callsign,
+                name: Radio.lookup.operatorText(stationMenu.stationId)
+            })
+        }
+    }
+
     delegate: ItemDelegate {
         width: list.width
         enabled: !model.outgoing && model.sourceId > 0
         onClicked: app.callPrivately(model.sourceId)
+        onPressAndHold: {
+            stationMenu.stationId = model.sourceId
+            stationMenu.callsign = model.sourceCall || Radio.lookup.callsign(model.sourceId)
+            stationMenu.popup()
+        }
 
         contentItem: RowLayout {
             spacing: app.spacingUnit

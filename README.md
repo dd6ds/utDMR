@@ -34,7 +34,8 @@ from a local stand-in server (`tools/screenshots/`), not from the network.
   that briefly loses contact does not cut you off.
 - Shows callsign, name and location of the talking station (radioid.net) and
   talkgroup names (BrandMeister API), cached on the phone.
-- *Last heard* list of the recent calls; tap a station to call it privately.
+- *Last heard* list of the recent calls; tap a station to call it privately,
+  long-press it to add it to the contacts.
   The *Radio* page shows the last three different stations heard, with
   callsign and name.
 - *Echo* page: talk to an echo service (BrandMeister parrot 9990 or 262997)

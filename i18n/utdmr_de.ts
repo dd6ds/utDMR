@@ -151,22 +151,32 @@
   <context>
     <name>LastHeardPage</name>
     <message>
-      <location filename="../qml/LastHeardPage.qml" line="16" />
+      <location filename="../qml/LastHeardPage.qml" line="17" />
       <source>Nothing heard yet</source>
       <translation>Noch nichts gehört</translation>
     </message>
     <message>
-      <location filename="../qml/LastHeardPage.qml" line="55" />
+      <location filename="../qml/LastHeardPage.qml" line="30" />
+      <source>Add %1 to contacts</source>
+      <translation>%1 zu Kontakten hinzufügen</translation>
+    </message>
+    <message>
+      <location filename="../qml/LastHeardPage.qml" line="31" />
+      <source>%1 is already a contact</source>
+      <translation>%1 ist schon ein Kontakt</translation>
+    </message>
+    <message>
+      <location filename="../qml/LastHeardPage.qml" line="80" />
       <source>Private call</source>
       <translation>Privatruf</translation>
     </message>
     <message>
-      <location filename="../qml/LastHeardPage.qml" line="71" />
+      <location filename="../qml/LastHeardPage.qml" line="96" />
       <source>live</source>
       <translation>live</translation>
     </message>
     <message>
-      <location filename="../qml/LastHeardPage.qml" line="71" />
+      <location filename="../qml/LastHeardPage.qml" line="96" />
       <source>%1 s</source>
       <translation>%1 s</translation>
     </message>
